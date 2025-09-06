@@ -1,0 +1,7 @@
+{% extends "admin/base.html" %}
+{% load i18n static %}
+{% block branding %}{{ block.super }}{% endblock %}
+{% block nav-global %}
+  {{ block.super }}
+  <a href="/" class="button" style="margin-left:8px;">Volver al inicio</a>
+{% endblock %}
